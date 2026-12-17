@@ -31,7 +31,7 @@ Send `POST /api/token/` with the account email and password. The response contai
 Authorization: Bearer <access_token>
 ```
 
-The access token is valid for 30 days. The refresh token is valid for 7 days. Fetch a new access token when you start a new integration run, or exchange the refresh token at `POST /api/token/refresh/`.
+The access token is valid for 14 days. The refresh token is valid for 30 days. Fetch a new access token when you start a new integration run, or exchange the refresh token at `POST /api/token/refresh/`.
 
 A valid login without `users.api_access` returns HTTP 403.
 
